@@ -2,25 +2,40 @@
 <html lang="en">
 <head>
 	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<meta
+		name="viewport"
+		content="width=device-width, initial-scale=1.0"
+	>
 
 	<title>Areskael Softworks</title>
 
 	<meta
 		name="description"
-		content="Areskael Softworks is a one-year experiment to create 25 small games while learning game development in public."
+		content="Areskael Softworks documents a one-year experiment to create 25 small games while learning game development in public."
 	>
 
-	<link rel="stylesheet" href="assets/css/style.css">
+	<link
+		rel="stylesheet"
+		href="assets/css/style.css"
+	>
 </head>
 
 <body>
 	<header class="site-header">
-		<a class="site-logo" href="index.html">
-			Areskael Softworks
+		<a
+			class="site-logo"
+			href="index.html"
+			aria-label="Areskael Softworks homepage"
+		>
+			<span class="logo-mark">A</span>
+			<span>Areskael Softworks</span>
 		</a>
 
-		<nav class="site-nav" aria-label="Main navigation">
+		<nav
+			class="site-nav"
+			aria-label="Main navigation"
+		>
 			<a href="#games">Games</a>
 			<a href="#devlog">Devlog</a>
 			<a href="#about">About</a>
@@ -29,7 +44,9 @@
 
 	<main>
 		<section class="hero">
-			<p class="eyebrow">Independent game development</p>
+			<p class="eyebrow">
+				Independent game development
+			</p>
 
 			<h1>
 				25 tiny games.<br>
@@ -43,31 +60,48 @@
 			</p>
 
 			<div class="hero-actions">
-				<a class="button button-primary" href="#games">
+				<a
+					class="button button-primary"
+					href="#games"
+				>
 					View the games
 				</a>
 
-				<a class="button button-secondary" href="#about">
+				<a
+					class="button button-secondary"
+					href="#about"
+				>
 					Read about the project
 				</a>
 			</div>
 		</section>
 
-		<section class="featured-project" id="games">
+		<section
+			class="featured-project"
+			id="games"
+		>
 			<div class="section-heading">
-				<p class="eyebrow">Game 01</p>
-				<h2>Just Ducky</h2>
+				<p class="eyebrow">
+					Game 01
+				</p>
+
+				<h2>
+					Just Ducky
+				</h2>
 			</div>
 
 			<div class="project-grid">
 				<div class="project-image">
 					<div class="image-placeholder">
-						Just Ducky screenshot coming soon
+						<p>
+							Just Ducky screenshot coming soon
+						</p>
 					</div>
 				</div>
 
 				<div class="project-details">
 					<p class="project-status">
+						<span class="status-dot"></span>
 						In development
 					</p>
 
@@ -89,6 +123,11 @@
 						</div>
 
 						<div>
+							<dt>Platform</dt>
+							<dd>Itch.io</dd>
+						</div>
+
+						<div>
 							<dt>Release</dt>
 							<dd>August 2026</dd>
 						</div>
@@ -99,11 +138,23 @@
 
 		<section class="progress-section">
 			<div class="section-heading">
-				<p class="eyebrow">The experiment</p>
-				<h2>1 of 25 games underway</h2>
+				<p class="eyebrow">
+					The experiment
+				</p>
+
+				<h2>
+					1 of 25 games underway
+				</h2>
 			</div>
 
-			<div class="progress-track" aria-label="1 of 25 games">
+			<div
+				class="progress-track"
+				role="progressbar"
+				aria-label="25 game project progress"
+				aria-valuemin="0"
+				aria-valuemax="25"
+				aria-valuenow="1"
+			>
 				<div class="progress-fill"></div>
 			</div>
 
@@ -113,14 +164,24 @@
 			</p>
 		</section>
 
-		<section class="devlog-section" id="devlog">
+		<section
+			class="devlog-section"
+			id="devlog"
+		>
 			<div class="section-heading">
-				<p class="eyebrow">Latest devlog</p>
-				<h2>Building the first duck</h2>
+				<p class="eyebrow">
+					Latest devlog
+				</p>
+
+				<h2>
+					Building the first duck
+				</h2>
 			</div>
 
 			<article class="devlog-card">
-				<p class="devlog-date">August 2, 2026</p>
+				<p class="devlog-date">
+					August 2, 2026
+				</p>
 
 				<p>
 					The first day focused on reusable scenes, nodes,
@@ -128,16 +189,27 @@
 					the race scene.
 				</p>
 
-				<a class="text-link" href="#">
+				<a
+					class="text-link"
+					href="#"
+				>
 					Read the full devlog
 				</a>
 			</article>
 		</section>
 
-		<section class="about-section" id="about">
+		<section
+			class="about-section"
+			id="about"
+		>
 			<div class="section-heading">
-				<p class="eyebrow">About Areskael Softworks</p>
-				<h2>Learning by shipping</h2>
+				<p class="eyebrow">
+					About Areskael Softworks
+				</p>
+
+				<h2>
+					Learning by shipping
+				</h2>
 			</div>
 
 			<div class="about-copy">
@@ -147,7 +219,7 @@
 				</p>
 
 				<p>
-					Every project will be released publicly, with devlogs,
+					Every project will be released publicly with devlogs,
 					source-control history, lessons learned, and a transparent
 					record of how artificial intelligence was used.
 				</p>
@@ -156,9 +228,13 @@
 	</main>
 
 	<footer class="site-footer">
-		<p>© 2026 Areskael Softworks</p>
+		<p>
+			© 2026 Areskael Softworks
+		</p>
 
-		<p>Built while learning in public.</p>
+		<p>
+			Built while learning in public.
+		</p>
 	</footer>
 
 	<script src="assets/js/main.js"></script>
